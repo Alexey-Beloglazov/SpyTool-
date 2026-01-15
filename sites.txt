@@ -1,0 +1,5 @@
+https://www.msn.com
+##https://www.bild.de
+##https://www.spiegel.de
+##https://www.nytimes.com
+## можно добавлять новые строки
